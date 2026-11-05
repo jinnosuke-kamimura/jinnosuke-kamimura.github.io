@@ -175,6 +175,9 @@ const japaneseContent = {
       title: "Examining Step-width Guidance Using a Soft Pneumatic Exosuit via Hip Abduction/Adduction Assistance",
       authors: "Jinnosuke Kamimura, Yuri Mikawa, Tetsuro Miyazaki, Kenji Kawashima",
       citation: "Sensors and Materials, 2026.",
+      links: [
+        { label: "DOI", href: "https://doi.org/10.18494/SAM6483" },
+      ],
     },
   ],
   fellowships: [
@@ -411,6 +414,9 @@ const englishContent = {
       title: "Examining Step-width Guidance Using a Soft Pneumatic Exosuit via Hip Abduction/Adduction Assistance",
       authors: "Jinnosuke Kamimura, Yuri Mikawa, Tetsuro Miyazaki, Kenji Kawashima",
       citation: "Sensors and Materials, 2026.",
+      links: [
+        { label: "DOI", href: "https://doi.org/10.18494/SAM6483" },
+      ],
     },
   ],
   fellowships: [
