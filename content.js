@@ -132,11 +132,11 @@ const japaneseContent = {
   ],
   domesticConferences: [
     {
-      year: "To appear",
+      year: "2026年12月",
       venue: "第35回日本コンピュータ外科学会大会",
       title: "空気圧駆動鉗子による推定把持力を用いた把持・牽引動作の模倣学習",
       authors: "上村仁之介，高杉颯汰，長ヶ部拓吾，川嶋健嗣",
-      citation: "第35回日本コンピュータ外科学会大会，to appear．",
+      citation: "第35回日本コンピュータ外科学会大会，2026年12月．",
     },
     {
       year: "2025年",
@@ -371,11 +371,11 @@ const englishContent = {
   ],
   domesticConferences: [
     {
-      year: "To appear",
+      year: "December 2026",
       venue: "第35回日本コンピュータ外科学会大会",
       title: "空気圧駆動鉗子による推定把持力を用いた把持・牽引動作の模倣学習",
       authors: "上村仁之介，高杉颯汰，長ヶ部拓吾，川嶋健嗣",
-      citation: "第35回日本コンピュータ外科学会大会，to appear．",
+      citation: "第35回日本コンピュータ外科学会大会, December 2026.",
     },
     {
       year: "2025",
