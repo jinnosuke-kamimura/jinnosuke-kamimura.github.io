@@ -199,7 +199,7 @@ const japaneseContent = {
   awards: [
     {
       year: "2027年",
-      issuer: "XACLE Challenge 2027",
+      issuer: "ICASSP 2027 SP Grand Challenge: XACLE Challenge 2027",
       title: "第2位（チーム部門）",
       detailItems: [
         { label: "チーム名", value: "Takano_UTokyo", quote: true },
@@ -460,7 +460,7 @@ const englishContent = {
   awards: [
     {
       year: "2027",
-      issuer: "XACLE Challenge 2027",
+      issuer: "ICASSP 2027 SP Grand Challenge: XACLE Challenge 2027",
       title: "2nd Place (Team Ranking)",
       detailItems: [
         { label: "Team:", value: "Takano_UTokyo", quote: true },
