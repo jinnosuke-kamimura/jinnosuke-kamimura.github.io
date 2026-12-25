@@ -324,20 +324,36 @@
     const punctuation = japanese ? "．" : ".";
     const detailValue = item.theme || item.detail;
     const detailLabel = item.detailLabel || (item.theme ? content.ui.awards.themeLabel : content.ui.awards.issuedBy);
-    const normalizedDetailLabel = japanese ? String(detailLabel || "").replace(/[：:]$/, "") : detailLabel;
+    const detailItems = Array.isArray(item.detailItems)
+      ? item.detailItems.filter(function (detailItem) {
+          return detailItem && detailItem.value;
+        })
+      : detailValue
+        ? [{ label: detailLabel, value: detailValue, quote: true }]
+        : [];
 
     if (item.issuer) {
       reference.append(createElement("span", "award-reference__issuer", item.issuer));
       reference.append(document.createTextNode(separator));
     }
     reference.append(createElement("span", "award-reference__title", item.title));
-    if (detailValue) {
+    if (detailItems.length) {
       reference.append(document.createTextNode(separator));
-      if (normalizedDetailLabel) {
-        reference.append(createElement("span", "award-reference__label", normalizedDetailLabel));
-        reference.append(document.createTextNode(japanese ? "" : " "));
-      }
-      reference.append(createElement("span", "award-reference__detail", openQuote + detailValue + closeQuote));
+      detailItems.forEach(function (detailItem, index) {
+        if (index > 0) {
+          reference.append(document.createTextNode(separator));
+        }
+        const detailLabelValue = japanese
+          ? String(detailItem.label || "").replace(/[：:]$/, "")
+          : detailItem.label || "";
+        if (detailLabelValue) {
+          reference.append(createElement("span", "award-reference__label", detailLabelValue));
+          reference.append(document.createTextNode(japanese ? "" : " "));
+        }
+        const value = String(detailItem.value);
+        const quotedValue = detailItem.quote === false ? value : openQuote + value + closeQuote;
+        reference.append(createElement("span", "award-reference__detail", quotedValue));
+      });
     }
     if (item.year) {
       reference.append(document.createTextNode(separator));

@@ -201,8 +201,15 @@ const japaneseContent = {
       year: "2027年",
       issuer: "XACLE Challenge 2027",
       title: "第2位（チーム部門）",
-      detailLabel: "チーム：",
-      detail: "Takano_UTokyo_04",
+      detailItems: [
+        { label: "チーム名", value: "Takano_UTokyo", quote: true },
+        { label: "出場者", value: "Taisei Takano, Jinnosuke Kamimura", quote: false },
+        {
+          label: "対象論文",
+          value: "SA-MOE: SCORE-ADAPTIVE MIXTURE OF EXPERTS WITH KNOWLEDGE DISTILLATION FOR THE XACLE CHALLENGE 2027",
+          quote: true,
+        },
+      ],
       source: "https://xacle.org/2027/results.html",
     },
     {
@@ -455,8 +462,15 @@ const englishContent = {
       year: "2027",
       issuer: "XACLE Challenge 2027",
       title: "2nd Place (Team Ranking)",
-      detailLabel: "Team:",
-      detail: "Takano_UTokyo_04",
+      detailItems: [
+        { label: "Team:", value: "Takano_UTokyo", quote: true },
+        { label: "Participants:", value: "Taisei Takano, Jinnosuke Kamimura", quote: false },
+        {
+          label: "Paper:",
+          value: "SA-MOE: SCORE-ADAPTIVE MIXTURE OF EXPERTS WITH KNOWLEDGE DISTILLATION FOR THE XACLE CHALLENGE 2027",
+          quote: true,
+        },
+      ],
       source: "https://xacle.org/2027/results.html",
     },
     {
