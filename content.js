@@ -227,6 +227,12 @@ const japaneseContent = {
   projects: [],
   timeline: [
     {
+      period: "2026年10月–現在",
+      title: "IST-RA",
+      organization: "東京大学",
+      detail: "",
+    },
+    {
       period: "2026–now",
       title: "博士課程1年",
       organization: "東京大学・大学院情報理工学系研究科・システム情報学専攻",
@@ -481,6 +487,12 @@ const englishContent = {
   ],
   projects: [],
   timeline: [
+    {
+      period: "Oct 2026–now",
+      title: "IST-RA",
+      organization: "The University of Tokyo",
+      detail: "",
+    },
     {
       period: "2026–now",
       title: "First-Year Doctoral Student",
