@@ -198,6 +198,14 @@ const japaneseContent = {
   ],
   awards: [
     {
+      year: "2027年",
+      issuer: "XACLE Challenge 2027",
+      title: "第2位（チーム部門）",
+      detailLabel: "チーム：",
+      detail: "Takano_UTokyo_04",
+      source: "https://xacle.org/2027/results.html",
+    },
+    {
       year: "2025年11月",
       issuer: "公益社団法人 計測自動制御学会（SICE）産業応用部門",
       title: "流体計測制御シンポジウム ベストプレゼンテーション賞",
@@ -443,6 +451,14 @@ const englishContent = {
     },
   ],
   awards: [
+    {
+      year: "2027",
+      issuer: "XACLE Challenge 2027",
+      title: "2nd Place (Team Ranking)",
+      detailLabel: "Team:",
+      detail: "Takano_UTokyo_04",
+      source: "https://xacle.org/2027/results.html",
+    },
     {
       year: "Nov 2025",
       issuer: "The Society of Instrument and Control Engineers (SICE), Industrial Applications Division",
